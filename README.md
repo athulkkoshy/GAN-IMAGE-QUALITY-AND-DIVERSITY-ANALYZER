@@ -77,7 +77,7 @@ python app.py
 
 **Athul K Koshy**
 
-- [GitHub](https://github.com/athul-hue)
+- [GitHub](https://github.com/athulkkoshy)
 - [LinkedIn](https://www.linkedin.com/in/athul-k-koshy-340bb8325/)
 - [Portfolio](https://athulkoshy.netlify.app/)
 
